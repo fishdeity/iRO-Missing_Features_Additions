@@ -1246,6 +1246,11 @@
 300834#Baby Shark#
 300835#The Shark Family#
 
+//2026.12.22 ?¬ë¦¬?¤ë§ˆ???´ë²¤??
+301074#of False Santa#
+301075#of False Cookie#
+//2026.12.22 ?¬ë¦¬?¤ë§ˆ???´ë²¤??end
+
 //-Custom Edits-
 
 //--Flame Basin cards missing
@@ -3489,6 +3494,7 @@
 //--Ep 20 Enchants Missing
 //--S3 Battle Pass and Gatchaman Enchants Missing
 //--Biosphere Depth Enchants Missing
+//--Many enchants missing, no longer being updated
 
-//Edited by FishDeity (Oct 8 2026)
+//Edited by FishDeity (Dec 22 2026)
 //-Custom Edits End Here-
