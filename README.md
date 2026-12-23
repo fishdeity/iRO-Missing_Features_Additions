@@ -126,6 +126,10 @@ This replaces the irowiki qol patcher since it is now outdated and not maintaine
 
 # Changelog #
 Check out [dev branch](https://github.com/fishdeity/iRO-Missing_Features_Additions/tree/dev_branch) if you like to see some file changes through Git w/o opening the gpfs.
+- 2026 Dec 22:
+  - **bgm_missing_added.gpf**: File updated.
+  - **card_art_missing_added.gpf**: File updated.
+  - **card_enchant_prefixes.gpf**: File updated.
 - 2026 Oct 11:
   - **bgm_missing_added.gpf**: Baby Shark and Biosphere Abyss maps added.
   - **card_art_missing_added.gpf**: Baby Shark cards update.
