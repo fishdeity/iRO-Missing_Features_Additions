@@ -1403,6 +1403,11 @@
 300834#CLB_BS_Card1#
 300835#CLB_BS_Card2#
 
+
+//2026.12.22 크리스마스 이벤트
+301074#안토니오카드#
+301075#포악해진쿠키카드#
+
 //-Custom Edits-
 
 //--Sealed MVPs : Sorry images replaced
@@ -1486,5 +1491,5 @@
 4881#sorry#
 4755#sorry#
 
-//Edited by FishDeity (Oct 8 2026)
+//Edited by FishDeity (Dec 22 2026)
 //-Custom Edits End Here-
