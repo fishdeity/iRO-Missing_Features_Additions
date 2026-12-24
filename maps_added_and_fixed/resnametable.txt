@@ -698,10 +698,10 @@ eairplane1.rsw#airplane.rsw#
 1@summon.rsw#guild_vs5.rsw#
 유저인터페이스\map\1@summon.bmp#유저인터페이스\map\guild_vs5.bmp#
 
-2@summon.gnd#guild_vs5.gnd#
-2@summon.gat#guild_vs5.gat#
-2@summon.rsw#guild_vs5.rsw#
-유저인터페이스\map\2@summon.bmp#유저인터페이스\map\guild_vs5.bmp#
+2@summon.gnd#jor_twig.gnd#
+2@summon.gat#jor_twig.gat#
+2@summon.rsw#jor_twig.rsw#
+유저인터페이스\map\2@summon.bmp#유저인터페이스\map\jor_twig.bmp#
 
 1@spx5.gnd#in_sphinx5.gnd#
 1@spx5.gat#in_sphinx5.gat#
@@ -2916,5 +2916,5 @@ pbse.rsw#cmd_bhole.rsw#
 유저인터페이스\map\1@pump.bmp#유저인터페이스\map\1@pump.bmp#
 유저인터페이스\map\2@pump.bmp#유저인터페이스\map\2@pump.bmp#
 
-//Edited by FishDeity (Oct 10 2026)
+//Edited by FishDeity (Dec 23 2026)
 //Custom Edits end
