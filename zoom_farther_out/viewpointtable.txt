@@ -1289,5 +1289,8 @@ bl_depth1.rsw#	10#	1200#	500#	-360#	360#	0#	-1#	-66#	-65#
 bphunt_hi2.rsw#	10#	1200#	500#	-360#	360#	0#	-1#	-66#	-65#
 bphunt_low2.rsw#	10#	1200#	500#	-360#	360#	0#	-1#	-66#	-65#
 bl_depth2.rsw#	10#	1200#	500#	-360#	360#	0#	-1#	-66#	-65#
-//Edited by FishDeity (October 8 2026)
-//-Custom Edits End Here-
+//Xmas event 2026									
+2@summon.rsw#	10#	1200#	500#	-360#	360#	0#	-1#	-66#	-65#
+poring_tw.rsw#	10#	1200#	500#	-360#	360#	0#	-1#	-66#	-65#
+//Edited by FishDeity (Dec 23 2026)									
+//-Custom Edits End Here-									
